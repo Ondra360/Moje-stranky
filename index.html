@@ -111,6 +111,12 @@ p { margin: 0; }
 .shop i { aspect-ratio: 3/4; border-radius: 6px; display: block; background: var(--surface); border: 1px solid var(--line); }
 .shop i:nth-child(2) { background: var(--accent); border-color: var(--accent); opacity: .85; }
 .shop-name { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; }
+.therapy-preview { min-height: 220px; border-radius: 8px; padding: 24px; display: grid; align-content: center; justify-items: start; gap: 12px; background: #f3ede7; color: #42372f; }
+.therapy-preview .therapy-kicker { color: #786b60; }
+.therapy-preview .therapy-heading { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; letter-spacing: -.03em; }
+.therapy-preview .therapy-line { width: min(260px, 85%); height: 8px; border-radius: 99px; background: #c9b9aa; }
+.therapy-preview .therapy-line.short { width: min(180px, 60%); opacity: .7; }
+.therapy-preview .therapy-cta { margin-top: 4px; padding: 8px 14px; border-radius: 5px; background: #705b4b; color: #fff; font-size: 13px; }
 
 .how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .how > div { border-top: 3px solid var(--fg); padding-top: 14px; display: grid; gap: 8px; align-content: start; min-width: 0; }
@@ -193,7 +199,7 @@ p { margin: 0; }
   <section id="prace">
     <div class="sec-head">
       <h2>Vybrané weby</h2>
-      <p>Nejdřív moje hlavní práce, La Belle Boutique, pak web na bicí. Oba jsou živé, otevřete si je a projděte.</p>
+      <p>Ukázky webů pro různé obory. Všechny projekty si můžete otevřít a projít.</p>
     </div>
     <div class="work">
 
@@ -242,6 +248,24 @@ p { margin: 0; }
           <p>Elegantní web módního butiku na vlastní české doméně a moje největší ukázka. Úvodní stránka hned ukáže značku a kolekce, nabídka je přehledně rozdělená a prochází se hladce na počítači i na telefonu, odkud zákaznice většinou přicházejí. Od loga po fotky drží jednotný styl, takže butik působí důvěryhodně a profesionálně.</p>
           <div class="tags mono"><span>návrh i kód</span><span>pro mobil</span><span>vlastní doména</span><span>jednotný vzhled</span></div>
           <a class="go" href="https://labelleboutique.cz/" target="_blank" rel="noopener">Otevřít web →</a>
+        </div>
+      </article>
+      <article class="win case">
+        <div class="shot">
+          <div class="therapy-preview" aria-hidden="true">
+            <span class="mono therapy-kicker">TERAPIE · PODPORA</span>
+            <span class="therapy-heading">Zuzana<br>terapie</span>
+            <span class="therapy-line"></span>
+            <span class="therapy-line short"></span>
+            <span class="therapy-cta">Domluvit setkání</span>
+          </div>
+        </div>
+        <div class="info">
+          <span class="mono" style="color:var(--muted)">Terapeutická praxe</span>
+          <h3>Zuzana Terapie</h3>
+          <p>Web pro terapeutickou praxi Zuzany. Přehledná prezentace pro lidi, kteří hledají informace o terapii a chtějí se spojit.</p>
+          <div class="tags mono"><span>terapie</span><span>webová prezentace</span><span>zuzanaterapie.cz</span></div>
+          <a class="go" href="https://zuzanaterapie.cz/" target="_blank" rel="noopener">Otevřít web →</a>
         </div>
       </article>
 
