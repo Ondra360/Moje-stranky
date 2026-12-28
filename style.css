@@ -250,8 +250,13 @@ h1[data-pruzne] { font-size: clamp(2.7rem, 7.6vw, 8.4rem); }
   .napoveda { right: auto; left: var(--okraj); bottom: -2.5rem; }
 
   .labelle-scena, .dvojice, .dvojice-obracene, .google-mrizka { grid-template-columns: minmax(0, 1fr); }
-  .labelle-scena { padding: var(--mezera) var(--okraj) calc(var(--mezera) * 1.35); }
-  .labelle-text { max-width: 36rem; }
+  /* La Belle: pod sebou jde logo, jedna věta, hned ukázka webu a pak tlačítko */
+  .labelle-scena { gap: 0; padding: clamp(3.5rem, 9vw, 5rem) var(--okraj) var(--mezera); }
+  .labelle-text { display: contents; }
+  .labelle .fakta, .labelle .jen-vedle { display: none; }
+  .labelle .uvodka { margin-block: 1rem 1.75rem; }
+  .labelle .zarizeni { order: 1; }
+  .labelle .tlacitko { order: 2; justify-self: start; margin-top: clamp(5rem, 15vw, 8rem); }
   .zuzana .popis { order: -1; }
   .zarizeni .ram-mobil { width: 30%; right: -1%; bottom: -16%; }
 }
