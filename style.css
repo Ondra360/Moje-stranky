@@ -45,6 +45,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .obal { width: min(100%, 90rem); margin-inline: auto; padding-inline: var(--okraj); }
 
+/* Sekce se o 1 px překrývají, aby mezi nimi na jemných displejích neprosvítal podklad */
+.labelle, .zuzana, .bici, .dobro, .google, .postup, .kontakt { margin-top: -1px; }
+
 .preskocit {
   position: absolute; left: 1rem; top: -4rem; z-index: 50;
   padding: .7rem 1rem; background: var(--inkoust); color: var(--bila); border-radius: var(--radius);
@@ -239,6 +242,9 @@ h1[data-pruzne] { font-size: clamp(2.7rem, 7.6vw, 8.4rem); }
 }
 
 @media (max-width: 61.99rem) {
+  /* Podle podkladu stránky barví Chrome na telefonu pruh u systémových tlačítek, proto tu není žlutá. */
+  body { background: var(--inkoust); }
+
   .uvod { min-height: 0; }
   .uvod-text { padding-bottom: 1rem; margin-block: 0; }
   .uvod .perex { max-width: 33em; }
